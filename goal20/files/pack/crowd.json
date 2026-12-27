@@ -1,0 +1,73 @@
+{
+ "about": "colour.rgb cloth and skin without light, colour.a outline. light.r sky, light.g from the front left of the person, light.b front right (all x1.5), light.a 0 keep, .5 clothes, 1 club colour.",
+ "metres": [
+  1.72,
+  2.58
+ ],
+ "foot": -0.04,
+ "frames": [
+  "sit_hands",
+  "sit_lean",
+  "sit_arms",
+  "stand_loose",
+  "stand_folded",
+  "clap_open",
+  "clap_shut",
+  "arms_up_a",
+  "arms_up_b",
+  "fist_a",
+  "fist_b",
+  "jump_low",
+  "jump_high",
+  "groan_head",
+  "groan_face",
+  "scarf_up"
+ ],
+ "people": 24,
+ "far": {
+  "size": [
+   2048,
+   3456
+  ],
+  "cell": [
+   64,
+   96
+  ],
+  "angles": {
+   "0": [
+    0,
+    0
+   ],
+   "45": [
+    1024,
+    0
+   ],
+   "90": [
+    0,
+    2304
+   ],
+   "180": [
+    1024,
+    2304
+   ]
+  },
+  "note": "16 poses across. 24 people down for 0 and 45, the first 12 for 90 and 180. Angle = camera round to the person's own left; mirror for the right and swap light.g with light.b"
+ },
+ "near": {
+  "size": [
+   2048,
+   2304
+  ],
+  "cell": [
+   128,
+   192
+  ],
+  "angles": {
+   "0": [
+    0,
+    0
+   ]
+  },
+  "note": "front view of the first 12 people, for replays. Load on demand"
+ }
+}
