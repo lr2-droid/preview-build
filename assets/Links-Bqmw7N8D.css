@@ -1,0 +1,1 @@
+.world-links{gap:var(--s5);margin-block-start:var(--s5);display:grid}.world-links h2{font-size:var(--size-m);margin-block-end:var(--s1)}.world-links .row-link{min-height:3.25rem}@media (width>=56rem){.world-links{column-gap:var(--s6);grid-template-columns:repeat(3,minmax(0,1fr));margin-block-start:var(--s6)}}.league>.world-links{grid-column:1/-1}

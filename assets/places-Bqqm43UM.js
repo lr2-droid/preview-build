@@ -1,0 +1,1 @@
+import{r as e}from"./i18n-CHNGKRJT.js";await e([`worldHub`]);var t={market:[],board:[],money:[],history:[],manager:[],league:[],news:[],calendar:[],settings:[[`hub.help`,[`tools/keys`]]]},n=[[`tools/keys`,`to.tools/keys`]];export{n,t};

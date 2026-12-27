@@ -1,0 +1,1 @@
+export{u as Autosave,f as SaveError,a as advise,o as checkSpace,t as createLocalCloudStub,n as decideSync,r as deliverFile,s as detectDevice,p as isSaveError,l as lockCareer,m as newCareerId,d as openSaves,i as readPickedFile,c as requestPersistence}from"./src-Drb3p_ug.js";

@@ -1,0 +1,1 @@
+var e={"licences.title":`رخص البرامج مفتوحة المصدر`,"licences.sub":`بُنيت Unsackable بهذه المشاريع. شكرا لكل من يعمل عليها.`,"licences.by":`{licence}، الإصدار {version}`};export{e as default};
