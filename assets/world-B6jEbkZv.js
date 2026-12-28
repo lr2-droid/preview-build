@@ -1,0 +1,1 @@
+export{r as headlines}from"./world-C8IG7Wp2.js";
