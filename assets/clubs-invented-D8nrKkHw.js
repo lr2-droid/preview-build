@@ -1,0 +1,1 @@
+export{Fn as clubs,Ln as colours,In as default,Rn as format,zn as leagues,Bn as world}from"./first-HN0uk2-0.js";

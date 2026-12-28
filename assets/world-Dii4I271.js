@@ -1,0 +1,1 @@
+export{r as headlines}from"./world-DmiTBZYD.js";
