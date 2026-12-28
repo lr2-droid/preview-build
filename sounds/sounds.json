@@ -527,6 +527,24 @@
     "mp3": 86612
    },
    "low": true
+  },
+  "song-voices": {
+   "clips": {
+    "chant-low": [
+     0.3,
+     2.75
+    ],
+    "chant-high": [
+     3.17,
+     2.75
+    ]
+   },
+   "seconds": 6.04,
+   "bytes": {
+    "webm": 39328,
+    "mp3": 30692
+   },
+   "low": true
   }
  },
  "songs": {

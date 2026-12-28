@@ -1,0 +1,1 @@
+var e=[`Premier`,`First`,`Second`,`Third`];export{e as t};

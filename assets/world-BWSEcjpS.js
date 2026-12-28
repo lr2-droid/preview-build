@@ -1,0 +1,1 @@
+export{r as headlines}from"./world-4ADPp2mf.js";

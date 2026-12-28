@@ -1,0 +1,1 @@
+var e=`app-battery`,t=(()=>{try{return localStorage.getItem(e)===`on`}catch{return!1}})(),n=()=>t;function r(n){t=n;try{localStorage.setItem(e,n?`on`:`off`)}catch{}}export{n,r as t};

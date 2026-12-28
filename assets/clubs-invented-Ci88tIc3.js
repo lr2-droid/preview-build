@@ -1,0 +1,1 @@
+export{t as clubs,r as colours,n as default,i as format,a as leagues,o as world}from"./clubs-invented-HHMWjDqd.js";

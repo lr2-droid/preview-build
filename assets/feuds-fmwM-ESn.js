@@ -1,0 +1,1 @@
+import{t}from"./rivals-DKK41wr8.js";var e={near:t,invented:t},n=(t,n)=>Object.entries(e[t][n]??{}).filter(([,t])=>t>=60).sort((t,e)=>e[1]-t[1])[0]?.[0];export{n as worstOf};
