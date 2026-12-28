@@ -1,0 +1,1 @@
+var e={game:`Unsackable`,gameVersion:`0.1.0`,formatVersion:1,migrations:[],validate:e=>typeof e.world==`string`&&e.world.length>1e3?[]:[`the world is missing`]};export{e as t};

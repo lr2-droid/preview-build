@@ -1,0 +1,1460 @@
+{
+ "about": "Metres, y up, front towards +z at rot 0, rot in degrees about y, origin on the ground at the middle of the base. Pitch 105 x 68: x along it, main camera side is +z. triangles: [near, far]. foot: x0, z0, x1, z1 on the ground. seats: places to sit. extra: left out on the low level.",
+ "licences": {
+  "ours": "Made by our own script, tools/build_pieces.py",
+  "bag": {
+   "name": "First aid kit",
+   "by": "etwo",
+   "link": "https://sketchfab.com/3d-models/first-aid-kit-18efbcf2b9ab4971a00d03258abb6eab",
+   "licence": "CC BY 4.0",
+   "changed": "Points reduced, colours and marks changed, light in the corners added"
+  },
+  "stretcher": {
+   "name": "Stretcher",
+   "by": "re1monsen",
+   "link": "https://sketchfab.com/3d-models/stretcher-ec575b9c79b04a1fbda3f40e260d1cb5",
+   "licence": "CC BY 4.0",
+   "changed": "Points reduced, colours and marks changed, light in the corners added"
+  },
+  "tray": {
+   "name": "Storage Tray",
+   "by": "Saandy",
+   "link": "https://sketchfab.com/3d-models/storage-tray-7e4d5f924ebb48658380fddf47758809",
+   "licence": "CC BY 4.0",
+   "changed": "Points reduced, colours and marks changed, light in the corners added"
+  },
+  "crate": {
+   "name": "Plastic Crate",
+   "by": "Dabbre",
+   "link": "https://sketchfab.com/3d-models/plastic-crate-7b9426222f0c4838bfbc13850095bb3f",
+   "licence": "CC BY 4.0",
+   "changed": "Points reduced, colours and marks changed, light in the corners added"
+  },
+  "photo": {
+   "name": "DSLR Camera (body only; lens and stand are ours)",
+   "by": "John Dinwiddie",
+   "link": "https://sketchfab.com/3d-models/dslr-camera-4b0f32666d1c4fabbb26aa3ced6b36f4",
+   "licence": "CC BY 4.0",
+   "changed": "Points reduced, colours and marks changed, light in the corners added"
+  },
+  "barrier": {
+   "name": "Crowd Control Barrier",
+   "by": "Willow Lake Studio",
+   "link": "https://sketchfab.com/3d-models/crowd-control-barrier-3cb00ccf0a7e4a6ba6aafcce80810fbe",
+   "licence": "CC BY 4.0",
+   "changed": "Points reduced, colours and marks changed, light in the corners added"
+  }
+ },
+ "pieces": [
+  {
+   "name": "dugout",
+   "far": "dugout_far",
+   "size": [
+    8.3,
+    2.281,
+    1.908
+   ],
+   "foot": [
+    -4.15,
+    -0.97,
+    4.15,
+    0.92
+   ],
+   "triangles": [
+    12634,
+    958
+   ],
+   "what": "Team bench under a smoked roof, 13 padded seats in club colour",
+   "place": "Far touchline, x -13 and 13, z -38.15, in front of the boards",
+   "licence": "ours",
+   "seats": [
+    [
+     -3.628,
+     0.06,
+     -0.4
+    ],
+    [
+     -3.023,
+     0.06,
+     -0.4
+    ],
+    [
+     -2.418,
+     0.06,
+     -0.4
+    ],
+    [
+     -1.814,
+     0.06,
+     -0.4
+    ],
+    [
+     -1.209,
+     0.06,
+     -0.4
+    ],
+    [
+     -0.605,
+     0.06,
+     -0.4
+    ],
+    [
+     0,
+     0.06,
+     -0.4
+    ],
+    [
+     0.605,
+     0.06,
+     -0.4
+    ],
+    [
+     1.209,
+     0.06,
+     -0.4
+    ],
+    [
+     1.814,
+     0.06,
+     -0.4
+    ],
+    [
+     2.418,
+     0.06,
+     -0.4
+    ],
+    [
+     3.023,
+     0.06,
+     -0.4
+    ],
+    [
+     3.628,
+     0.06,
+     -0.4
+    ]
+   ]
+  },
+  {
+   "name": "dugout_seat",
+   "far": "dugout_seat_far",
+   "size": [
+    0.535,
+    1.229,
+    0.726
+   ],
+   "foot": [
+    -0.17,
+    -0.19,
+    0.17,
+    0.15
+   ],
+   "triangles": [
+    864,
+    40
+   ],
+   "what": "One padded bench seat",
+   "place": "Anywhere",
+   "licence": "ours"
+  },
+  {
+   "name": "club_shelter",
+   "far": "club_shelter_far",
+   "size": [
+    4.56,
+    2.28,
+    1.7
+   ],
+   "foot": [
+    -2.23,
+    -0.72,
+    2.23,
+    0.65
+   ],
+   "triangles": [
+    1368,
+    296
+   ],
+   "what": "Small club bench: painted steel, sheet roof, planks",
+   "place": "Far touchline of a small ground, x -13 and 13, z -38.1",
+   "licence": "ours",
+   "seats": [
+    [
+     -1.8,
+     0.02,
+     -0.28
+    ],
+    [
+     -1.2,
+     0.02,
+     -0.28
+    ],
+    [
+     -0.6,
+     0.02,
+     -0.28
+    ],
+    [
+     0,
+     0.02,
+     -0.28
+    ],
+    [
+     0.6,
+     0.02,
+     -0.28
+    ],
+    [
+     1.2,
+     0.02,
+     -0.28
+    ],
+    [
+     1.8,
+     0.02,
+     -0.28
+    ]
+   ]
+  },
+  {
+   "name": "tunnel",
+   "far": "tunnel_far",
+   "size": [
+    3.84,
+    2.519,
+    4.825
+   ],
+   "foot": [
+    -1.92,
+    -2.34,
+    1.92,
+    2.49
+   ],
+   "triangles": [
+    3964,
+    702
+   ],
+   "what": "Players' tunnel that stretches out to the grass, open at both ends",
+   "place": "x 0, z -39.1: from the mouth in the stand to 2.8 m from the touchline",
+   "licence": "ours"
+  },
+  {
+   "name": "corner_flag",
+   "far": "corner_flag_far",
+   "size": [
+    0.568,
+    1.665,
+    0.214
+   ],
+   "foot": [
+    -0.11,
+    -0.11,
+    0.11,
+    0.11
+   ],
+   "triangles": [
+    296,
+    102
+   ],
+   "what": "Flag on a sprung post, cloth moves in the wind",
+   "place": "The four corners, x 52.5 z 34",
+   "licence": "ours"
+  },
+  {
+   "name": "board_led",
+   "far": "board_led_far",
+   "size": [
+    5,
+    1.073,
+    0.621
+   ],
+   "foot": [
+    -2.5,
+    -0.64,
+    2.5,
+    -0.01
+   ],
+   "triangles": [
+    728,
+    164
+   ],
+   "what": "5 m of lit advertising board with its frame; shows the match view's own moving pictures",
+   "place": "Anywhere round the pitch; the big ground already has a ring of them",
+   "licence": "ours"
+  },
+  {
+   "name": "board_fixed",
+   "far": "board_fixed_far",
+   "size": [
+    3.02,
+    0.933,
+    0.639
+   ],
+   "foot": [
+    -1.51,
+    -0.61,
+    1.51,
+    0.03
+   ],
+   "triangles": [
+    368,
+    122
+   ],
+   "what": "3 m painted board in both club colours, no words",
+   "place": "Small grounds, along the rail",
+   "licence": "ours"
+  },
+  {
+   "name": "flood_mast",
+   "far": "flood_mast_far",
+   "size": [
+    3.71,
+    24.45,
+    1.3
+   ],
+   "foot": [
+    -0.65,
+    -0.65,
+    0.65,
+    0.65
+   ],
+   "triangles": [
+    3060,
+    748
+   ],
+   "what": "24 m steel mast with 12 lamps",
+   "place": "Outside the four corners of a small ground, about x 63 z 46. Not in the layouts: our small ground already has masts",
+   "licence": "ours"
+  },
+  {
+   "name": "roof_lamp",
+   "far": "roof_lamp_far",
+   "size": [
+    2.9,
+    1.285,
+    0.612
+   ],
+   "foot": [
+    -1.33,
+    -0.28,
+    1.33,
+    -0.02
+   ],
+   "triangles": [
+    1676,
+    460
+   ],
+   "what": "Bank of eight lamps to hang under a roof edge",
+   "place": "Under the roof edge; the big ground already has baked ones",
+   "licence": "ours"
+  },
+  {
+   "name": "camera_gantry",
+   "far": "camera_gantry_far",
+   "size": [
+    5.266,
+    4.5,
+    2.6
+   ],
+   "foot": [
+    -2.77,
+    -1.3,
+    2.5,
+    1.3
+   ],
+   "triangles": [
+    1572,
+    552
+   ],
+   "what": "Scaffold platform for television cameras",
+   "place": "Small grounds: halfway line, behind the near rail",
+   "licence": "ours"
+  },
+  {
+   "name": "tv_camera",
+   "far": "tv_camera_far",
+   "size": [
+    0.871,
+    1.738,
+    1.479
+   ],
+   "foot": [
+    -0.44,
+    -0.71,
+    0.44,
+    0.57
+   ],
+   "triangles": [
+    1234,
+    330
+   ],
+   "what": "Large television camera with box lens on a wheeled base",
+   "place": "Far touchline by each penalty area, and on the gantry",
+   "licence": "ours"
+  },
+  {
+   "name": "pitch_camera",
+   "far": "pitch_camera_far",
+   "size": [
+    0.901,
+    1.534,
+    1.016
+   ],
+   "foot": [
+    -0.45,
+    -0.28,
+    0.45,
+    0.51
+   ],
+   "triangles": [
+    1150,
+    74
+   ],
+   "what": "Shoulder camera under a rain cover, on a tripod",
+   "place": "Behind each goal line, 1 m from the boards",
+   "licence": "ours"
+  },
+  {
+   "name": "goal_camera",
+   "far": "goal_camera_far",
+   "size": [
+    0.42,
+    0.671,
+    0.75
+   ],
+   "foot": [
+    -0.21,
+    -0.21,
+    0.21,
+    0.21
+   ],
+   "triangles": [
+    510,
+    60
+   ],
+   "what": "Small camera on a weighted foot",
+   "place": "Behind the net",
+   "licence": "ours"
+  },
+  {
+   "name": "photo_camera",
+   "far": "photo_camera_far",
+   "size": [
+    0.155,
+    1.056,
+    0.643
+   ],
+   "foot": [
+    -0.02,
+    0.1,
+    0.02,
+    0.14
+   ],
+   "triangles": [
+    2080,
+    84
+   ],
+   "what": "Photographer's camera with a long lens on a one-leg stand",
+   "place": "Beside a stool behind the goal line",
+   "licence": "photo"
+  },
+  {
+   "name": "photo_stool",
+   "far": "photo_stool_far",
+   "size": [
+    0.403,
+    0.418,
+    0.38
+   ],
+   "foot": [
+    -0.2,
+    -0.17,
+    0.2,
+    0.17
+   ],
+   "triangles": [
+    216,
+    100
+   ],
+   "what": "Folding cloth stool",
+   "place": "Behind the goal line, 1 m from the boards",
+   "licence": "ours"
+  },
+  {
+   "name": "sub_board",
+   "far": "sub_board_far",
+   "size": [
+    0.72,
+    0.564,
+    0.053
+   ],
+   "foot": [
+    -0.36,
+    -0.03,
+    0.36,
+    0.03
+   ],
+   "triangles": [
+    216,
+    88
+   ],
+   "what": "Substitution board, both sides lit, numbers set by code",
+   "place": "In the hands of the fourth official; the origin is his grip",
+   "licence": "ours"
+  },
+  {
+   "name": "review_screen",
+   "far": "review_screen_far",
+   "size": [
+    0.745,
+    1.533,
+    0.551
+   ],
+   "foot": [
+    -0.31,
+    -0.25,
+    0.31,
+    0.25
+   ],
+   "triangles": [
+    310,
+    86
+   ],
+   "what": "Screen where the referee looks at a replay",
+   "place": "Far touchline, x 6.4",
+   "licence": "ours"
+  },
+  {
+   "name": "physio_bag",
+   "far": "physio_bag_far",
+   "size": [
+    0.52,
+    0.354,
+    0.13
+   ],
+   "foot": [
+    -0.26,
+    -0.06,
+    0.26,
+    0.06
+   ],
+   "triangles": [
+    584,
+    116
+   ],
+   "what": "Red physio bag",
+   "place": "Beside each dugout",
+   "licence": "bag"
+  },
+  {
+   "name": "stretcher",
+   "far": "stretcher_far",
+   "size": [
+    1.95,
+    0.1,
+    0.502
+   ],
+   "foot": [
+    -0.98,
+    -0.25,
+    0.98,
+    0.25
+   ],
+   "triangles": [
+    2195,
+    601
+   ],
+   "what": "Folding stretcher, lying flat",
+   "place": "Between tunnel and dugout",
+   "licence": "stretcher"
+  },
+  {
+   "name": "bottle",
+   "far": "bottle_far",
+   "size": [
+    0.074,
+    0.24,
+    0.072
+   ],
+   "foot": [
+    -0.04,
+    -0.04,
+    0.04,
+    0.04
+   ],
+   "triangles": [
+    304,
+    106
+   ],
+   "what": "Squeeze bottle, 24 cm",
+   "place": "Beside the dugouts, in a goal net",
+   "licence": "ours"
+  },
+  {
+   "name": "bottle_crate",
+   "far": "bottle_crate_far",
+   "size": [
+    0.6,
+    0.272,
+    0.393
+   ],
+   "foot": [
+    -0.3,
+    -0.2,
+    0.3,
+    0.2
+   ],
+   "triangles": [
+    5970,
+    695
+   ],
+   "what": "Blue tray with 15 bottles",
+   "place": "In front of each dugout",
+   "licence": "tray"
+  },
+  {
+   "name": "drinks_crate",
+   "far": "drinks_crate_far",
+   "size": [
+    0.36,
+    0.308,
+    0.358
+   ],
+   "foot": [
+    -0.18,
+    -0.18,
+    0.18,
+    0.18
+   ],
+   "triangles": [
+    528,
+    158
+   ],
+   "what": "Open plastic crate",
+   "place": "Beside each dugout",
+   "licence": "crate"
+  },
+  {
+   "name": "cool_box",
+   "far": "cool_box_far",
+   "size": [
+    0.67,
+    0.5,
+    0.41
+   ],
+   "foot": [
+    -0.33,
+    -0.19,
+    0.33,
+    0.2
+   ],
+   "triangles": [
+    332,
+    104
+   ],
+   "what": "Cool box in club colour",
+   "place": "Beside each dugout",
+   "licence": "ours"
+  },
+  {
+   "name": "ball_stand",
+   "far": "ball_stand_far",
+   "size": [
+    0.52,
+    1.195,
+    0.52
+   ],
+   "foot": [
+    -0.26,
+    -0.26,
+    0.26,
+    0.26
+   ],
+   "triangles": [
+    1660,
+    204
+   ],
+   "what": "Plinth with the match ball",
+   "place": "Mouth of the tunnel before kick-off",
+   "licence": "ours"
+  },
+  {
+   "name": "ball_holder",
+   "far": "ball_holder_far",
+   "size": [
+    0.27,
+    0.235,
+    0.266
+   ],
+   "foot": [
+    -0.14,
+    -0.13,
+    0.14,
+    0.13
+   ],
+   "triangles": [
+    1456,
+    136
+   ],
+   "what": "Spare ball in a low ring",
+   "place": "Round the pitch, by the boards",
+   "licence": "ours"
+  },
+  {
+   "name": "gun_mic",
+   "far": "gun_mic_far",
+   "size": [
+    0.52,
+    0.639,
+    0.856
+   ],
+   "foot": [
+    -0.26,
+    -0.55,
+    0.26,
+    0.29
+   ],
+   "triangles": [
+    850,
+    106
+   ],
+   "what": "Long microphone in a fur cover on a low stand",
+   "place": "Behind the goal line and by the far boards",
+   "licence": "ours"
+  },
+  {
+   "name": "keeper_things",
+   "far": "keeper_things_far",
+   "size": [
+    0.577,
+    0.24,
+    0.24
+   ],
+   "foot": [
+    -0.23,
+    -0.12,
+    0.35,
+    0.12
+   ],
+   "triangles": [
+    752,
+    224
+   ],
+   "what": "Goalkeeper's towel and two bottles",
+   "place": "On the ground beside the post",
+   "licence": "ours"
+  },
+  {
+   "name": "crowd_barrier",
+   "far": "crowd_barrier_far",
+   "size": [
+    2.3,
+    0.888,
+    0.444
+   ],
+   "foot": [
+    -1.15,
+    -0.22,
+    1.15,
+    0.22
+   ],
+   "triangles": [
+    1047,
+    86
+   ],
+   "what": "2.3 m steel barrier",
+   "place": "Beside the tunnel, in front of standing people",
+   "licence": "barrier"
+  }
+ ],
+ "layouts": {
+  "arena": [
+   {
+    "name": "tunnel",
+    "x": 0,
+    "z": -39.1,
+    "rot": 0
+   },
+   {
+    "name": "review_screen",
+    "x": 6.4,
+    "z": -38.2,
+    "rot": 0
+   },
+   {
+    "name": "stretcher",
+    "x": -5.3,
+    "z": -38.3,
+    "rot": 0
+   },
+   {
+    "name": "crowd_barrier",
+    "x": -2.6,
+    "z": -38,
+    "rot": 90,
+    "extra": 1
+   },
+   {
+    "name": "crowd_barrier",
+    "x": 2.6,
+    "z": -38,
+    "rot": 90,
+    "extra": 1
+   },
+   {
+    "name": "dugout",
+    "x": -13,
+    "z": -38.15,
+    "rot": 0
+   },
+   {
+    "name": "physio_bag",
+    "x": -8.35,
+    "z": -37.6,
+    "rot": 12
+   },
+   {
+    "name": "cool_box",
+    "x": -18,
+    "z": -38.4,
+    "rot": 8
+   },
+   {
+    "name": "bottle_crate",
+    "x": -18.1,
+    "z": -37.5,
+    "rot": -14
+   },
+   {
+    "name": "drinks_crate",
+    "x": -8.1,
+    "z": -38.6,
+    "rot": 5
+   },
+   {
+    "name": "bottle",
+    "x": -16,
+    "z": -37.05,
+    "rot": 0,
+    "extra": 1
+   },
+   {
+    "name": "bottle",
+    "x": -14.75,
+    "z": -36.99,
+    "rot": 0,
+    "extra": 1
+   },
+   {
+    "name": "bottle",
+    "x": -10.5,
+    "z": -36.93,
+    "rot": 0,
+    "extra": 1
+   },
+   {
+    "name": "tv_camera",
+    "x": -34,
+    "z": -37.9,
+    "rot": 14
+   },
+   {
+    "name": "tv_camera",
+    "x": -34,
+    "z": 37.9,
+    "rot": 166
+   },
+   {
+    "name": "gun_mic",
+    "x": -25,
+    "z": -38.4,
+    "rot": 0,
+    "extra": 1
+   },
+   {
+    "name": "gun_mic",
+    "x": -25,
+    "z": 38.4,
+    "rot": 180,
+    "extra": 1
+   },
+   {
+    "name": "ball_holder",
+    "x": -21,
+    "z": -38.7,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": -43,
+    "z": -38.7,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": -10,
+    "z": 38.7,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": -30,
+    "z": 38.7,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": -46,
+    "z": 38.7,
+    "rot": 0
+   },
+   {
+    "name": "goal_camera",
+    "x": -55.6,
+    "z": 1.4,
+    "rot": 90
+   },
+   {
+    "name": "keeper_things",
+    "x": -53.2,
+    "z": -4.6,
+    "rot": 90
+   },
+   {
+    "name": "gun_mic",
+    "x": -57,
+    "z": -5.6,
+    "rot": 82
+   },
+   {
+    "name": "gun_mic",
+    "x": -57,
+    "z": 6,
+    "rot": 98
+   },
+   {
+    "name": "pitch_camera",
+    "x": -57.2,
+    "z": -7.4,
+    "rot": 76
+   },
+   {
+    "name": "pitch_camera",
+    "x": -57.2,
+    "z": 8,
+    "rot": 104
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": -21.5,
+    "rot": 72
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": -21.34,
+    "rot": 72
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": -18.9,
+    "rot": 72
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": -18.74,
+    "rot": 72
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": -16.4,
+    "rot": 72
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": -16.24,
+    "rot": 72
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": -13.8,
+    "rot": 72
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": -13.64,
+    "rot": 72
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": -11.2,
+    "rot": 72
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": -11.04,
+    "rot": 72
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": 11.6,
+    "rot": 108
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": 11.76,
+    "rot": 108
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": 14.1,
+    "rot": 108
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": 14.26,
+    "rot": 108
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": 16.7,
+    "rot": 108
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": 16.86,
+    "rot": 108
+   },
+   {
+    "name": "photo_stool",
+    "x": -57.45,
+    "z": 19.4,
+    "rot": 108
+   },
+   {
+    "name": "photo_camera",
+    "x": -56.95,
+    "z": 19.56,
+    "rot": 108
+   },
+   {
+    "name": "ball_holder",
+    "x": -57.6,
+    "z": 25.5,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": -57.6,
+    "z": -25.5,
+    "rot": 0
+   },
+   {
+    "name": "dugout",
+    "x": 13,
+    "z": -38.15,
+    "rot": 0
+   },
+   {
+    "name": "physio_bag",
+    "x": 8.35,
+    "z": -37.6,
+    "rot": -12
+   },
+   {
+    "name": "cool_box",
+    "x": 18,
+    "z": -38.4,
+    "rot": 8
+   },
+   {
+    "name": "bottle_crate",
+    "x": 18.1,
+    "z": -37.5,
+    "rot": 14
+   },
+   {
+    "name": "drinks_crate",
+    "x": 8.1,
+    "z": -38.6,
+    "rot": 5
+   },
+   {
+    "name": "bottle",
+    "x": 10,
+    "z": -37.05,
+    "rot": 0,
+    "extra": 1
+   },
+   {
+    "name": "bottle",
+    "x": 11.25,
+    "z": -36.99,
+    "rot": 0,
+    "extra": 1
+   },
+   {
+    "name": "bottle",
+    "x": 15.5,
+    "z": -36.93,
+    "rot": 0,
+    "extra": 1
+   },
+   {
+    "name": "tv_camera",
+    "x": 34,
+    "z": -37.9,
+    "rot": -14
+   },
+   {
+    "name": "tv_camera",
+    "x": 34,
+    "z": 37.9,
+    "rot": 194
+   },
+   {
+    "name": "gun_mic",
+    "x": 25,
+    "z": -38.4,
+    "rot": 0,
+    "extra": 1
+   },
+   {
+    "name": "gun_mic",
+    "x": 25,
+    "z": 38.4,
+    "rot": 180,
+    "extra": 1
+   },
+   {
+    "name": "ball_holder",
+    "x": 21,
+    "z": -38.7,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": 43,
+    "z": -38.7,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": 10,
+    "z": 38.7,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": 30,
+    "z": 38.7,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": 46,
+    "z": 38.7,
+    "rot": 0
+   },
+   {
+    "name": "goal_camera",
+    "x": 55.6,
+    "z": 1.4,
+    "rot": -90
+   },
+   {
+    "name": "keeper_things",
+    "x": 53.2,
+    "z": 4.6,
+    "rot": 90
+   },
+   {
+    "name": "gun_mic",
+    "x": 57,
+    "z": -5.6,
+    "rot": -82
+   },
+   {
+    "name": "gun_mic",
+    "x": 57,
+    "z": 6,
+    "rot": -98
+   },
+   {
+    "name": "pitch_camera",
+    "x": 57.2,
+    "z": -7.4,
+    "rot": -76
+   },
+   {
+    "name": "pitch_camera",
+    "x": 57.2,
+    "z": 8,
+    "rot": -104
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": -21.5,
+    "rot": -72
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": -21.34,
+    "rot": -72
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": -18.9,
+    "rot": -72
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": -18.74,
+    "rot": -72
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": -16.4,
+    "rot": -72
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": -16.24,
+    "rot": -72
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": -13.8,
+    "rot": -72
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": -13.64,
+    "rot": -72
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": -11.2,
+    "rot": -72
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": -11.04,
+    "rot": -72
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": 11.6,
+    "rot": -108
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": 11.76,
+    "rot": -108
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": 14.1,
+    "rot": -108
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": 14.26,
+    "rot": -108
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": 16.7,
+    "rot": -108
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": 16.86,
+    "rot": -108
+   },
+   {
+    "name": "photo_stool",
+    "x": 57.45,
+    "z": 19.4,
+    "rot": -108
+   },
+   {
+    "name": "photo_camera",
+    "x": 56.95,
+    "z": 19.56,
+    "rot": -108
+   },
+   {
+    "name": "ball_holder",
+    "x": 57.6,
+    "z": 25.5,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": 57.6,
+    "z": -25.5,
+    "rot": 0
+   }
+  ],
+  "town": [
+   {
+    "name": "club_shelter",
+    "x": -13,
+    "z": -38.1,
+    "rot": 0
+   },
+   {
+    "name": "physio_bag",
+    "x": -10.2,
+    "z": -37.5,
+    "rot": -20
+   },
+   {
+    "name": "cool_box",
+    "x": -15.9,
+    "z": -38.1,
+    "rot": 0
+   },
+   {
+    "name": "bottle_crate",
+    "x": -15.8,
+    "z": -37.4,
+    "rot": 9
+   },
+   {
+    "name": "keeper_things",
+    "x": -53.2,
+    "z": -4.6,
+    "rot": 90
+   },
+   {
+    "name": "photo_stool",
+    "x": -56,
+    "z": 9.5,
+    "rot": 102
+   },
+   {
+    "name": "photo_camera",
+    "x": -55.5,
+    "z": 9.6,
+    "rot": 102
+   },
+   {
+    "name": "photo_stool",
+    "x": -56,
+    "z": -8,
+    "rot": 90
+   },
+   {
+    "name": "ball_holder",
+    "x": -24,
+    "z": -36.8,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": -24,
+    "z": 36.8,
+    "rot": 0
+   },
+   {
+    "name": "club_shelter",
+    "x": 13,
+    "z": -38.1,
+    "rot": 0
+   },
+   {
+    "name": "physio_bag",
+    "x": 10.2,
+    "z": -37.5,
+    "rot": 20
+   },
+   {
+    "name": "cool_box",
+    "x": 15.9,
+    "z": -38.1,
+    "rot": 0
+   },
+   {
+    "name": "bottle_crate",
+    "x": 15.8,
+    "z": -37.4,
+    "rot": 9
+   },
+   {
+    "name": "keeper_things",
+    "x": 53.2,
+    "z": 4.6,
+    "rot": 90
+   },
+   {
+    "name": "photo_stool",
+    "x": 56,
+    "z": 9.5,
+    "rot": -102
+   },
+   {
+    "name": "photo_camera",
+    "x": 55.5,
+    "z": 9.6,
+    "rot": -102
+   },
+   {
+    "name": "photo_stool",
+    "x": 56,
+    "z": -8,
+    "rot": -90
+   },
+   {
+    "name": "ball_holder",
+    "x": 24,
+    "z": -36.8,
+    "rot": 0
+   },
+   {
+    "name": "ball_holder",
+    "x": 24,
+    "z": 36.8,
+    "rot": 0
+   },
+   {
+    "name": "pitch_camera",
+    "x": 0,
+    "z": 37.2,
+    "rot": 180
+   }
+  ]
+ }
+}

@@ -1,1 +1,0 @@
-var e={"licences.title":`Open-source licences`,"licences.sub":`Unsackable is built with these projects. Thank you to everyone who works on them.`,"licences.by":`{licence}, version {version}`,"licences.interface":`The screens`,"licences.engine":`The match and the season`,"licences.engine.none":`Nobody else’s work is in this part of the build yet.`};export{e as default};

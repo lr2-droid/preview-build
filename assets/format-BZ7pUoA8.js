@@ -1,0 +1,1 @@
+export{t as careerFormat}from"./format-cTFdTx35.js";
