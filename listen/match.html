@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One match, three grounds</title>
+<style>
+:root { color-scheme: light dark; --bg: light-dark(#f4f5f1, #10140f); --card: light-dark(#fff, #1a2019); --ink: light-dark(#141a13, #eef2ea); --soft: light-dark(#566052, #a3ae9d); --line: light-dark(#d5dacf, #2f382c); --go: light-dark(#1d6b3a, #6fd08f); --on-go: light-dark(#fff, #08150c); --away: light-dark(#b4531a, #f0a066) }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.45 system-ui, sans-serif; padding: 24px 16px 48px }
+main { max-width: 680px; margin: 0 auto }
+h1 { font-size: 26px; line-height: 1.2; margin: 0 0 8px }
+h2 { font-size: 19px; margin: 28px 0 10px }
+p { margin: 0 0 8px; color: var(--soft) }
+a { color: inherit }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer }
+button:focus-visible, canvas:focus-visible { outline: 3px solid var(--go); outline-offset: 2px }
+.card { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 14px; margin-top: 16px }
+#grounds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px }
+#grounds button { border: 1px solid var(--line); border-radius: 10px; background: var(--card); padding: 10px 6px; min-height: 64px; line-height: 1.25 }
+#grounds small { display: block; color: var(--soft); font-size: 14px }
+#grounds [aria-pressed=true] { border-color: var(--go); box-shadow: inset 0 0 0 1px var(--go) }
+.board { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center; font-weight: 600 }
+.board span:first-child { text-align: right }
+#score { font-size: 30px; font-variant-numeric: tabular-nums }
+.row { display: flex; align-items: center; gap: 14px; margin-top: 12px }
+#play { flex: none; width: 56px; height: 56px; border-radius: 50%; background: var(--go); color: var(--on-go); display: grid; place-items: center }
+#play svg { width: 22px; height: 22px; fill: currentColor }
+#clock { font-size: 20px; font-variant-numeric: tabular-nums; min-width: 4.2ch }
+#now { color: var(--soft) }
+#said { min-height: 3em; margin: 12px 0 0; color: var(--ink) }
+canvas { display: block; width: 100%; height: 110px; margin-top: 12px; cursor: pointer; touch-action: manipulation }
+#marks { list-style: none; margin: 0; padding: 0 }
+#marks button { display: grid; grid-template-columns: 3.4em 1fr auto; gap: 8px; width: 100%; text-align: left; min-height: 48px; align-items: center; padding: 6px 4px }
+#marks li + li { border-top: 1px solid var(--line) }
+#marks b { font-variant-numeric: tabular-nums }
+#marks .away { color: var(--away) }
+</style>
+</head>
+<body>
+<main>
+<h1>One match, three grounds</h1>
+<p>A whole match from the game's own engine in two minutes, the way "key moments" shows it. The crowd is driven by the match alone. Change the ground while it plays: the match stays where it is.</p>
+<div id="grounds"></div>
+<div class="card">
+  <div class="board"><span id="home"></span><span id="score">0:0</span><span id="away"></span></div>
+  <div class="row"><button id="play" aria-label="Play"></button><span id="clock">0'</span><span id="now"></span></div>
+  <canvas id="noise" tabindex="0" role="slider" aria-label="Position in the match" aria-valuemin="0"></canvas>
+  <p id="said"></p>
+</div>
+<p style="margin-top:10px;font-size:15px">Above the line: how loud the home stands are. Below it: the visitors' corner.</p>
+<h2>Jump to a moment</h2>
+<ul id="marks" class="card" style="padding:4px 10px"></ul>
+<p style="margin-top:24px"><a href="voice-60.html">Three commentators</a> · <a href="../">Back to the game</a></p>
+<p style="font-size:15px">With recordings by <a href="https://freesound.org/people/volivieri/sounds/37158/">volivieri</a>, <a href="https://freesound.org/people/Kyster/sounds/77988/">Kyster</a>, <a href="https://freesound.org/people/paulw2k/sounds/196461/">paulw2k</a>, <a href="https://freesound.org/people/escortmarius/sounds/204679/">escortmarius</a>, <a href="https://freesound.org/people/Eelke/sounds/266659/">Eelke</a>, <a href="https://freesound.org/people/14GPanskaValaChristoffer/sounds/420164/">14GPanskaValaChristoffer</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and <a href="https://creativecommons.org/licenses/by/3.0/">3.0</a>, changed. <a href="../#/settings/licences">Every title</a>.</p>
+</main>
+<script src="match/match.js"></script>
+<script>
+const M = window.MATCH, $ = (id) => document.getElementById(id), sound = new Audio()
+const PLAY = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg>', STOP = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg>'
+let now = M.versions[0], wanted = 0
+sound.preload = 'none'
+$('home').textContent = M.names.home; $('away').textContent = M.names.away; $('play').innerHTML = PLAY
+$('noise').setAttribute('aria-valuemax', Math.round(M.seconds))
+const matchTime = (w) => { let i = 0; while (i < M.timeline.length - 2 && M.timeline[i + 1].at <= w) i++; const a = M.timeline[i], b = M.timeline[i + 1]; return a.t + (b.t - a.t) * Math.min(1, (w - a.at) / (b.at - a.at || 1)) }
+function minute(t) {
+  const p = M.periods.findLast((p) => t >= p.start) ?? M.periods[0], s = Math.min(t, p.end) - p.start, m = Math.floor((p.clock + s) / 60) + 1, last = (p.clock + p.regular) / 60
+  return m > last ? `${last}+${m - last}'` : `${m}'`
+}
+function draw(w) {
+  const c = $('noise'), k = devicePixelRatio || 1, W = c.clientWidth, H = c.clientHeight, x = c.getContext('2d'), get = (n) => { const e = document.createElement('i'); e.style.color = `var(${n})`; document.body.append(e); const v = getComputedStyle(e).color; e.remove(); return v }
+  if (!draw.ink) draw.ink = { go: get('--go'), line: get('--line'), away: get('--away'), ink: get('--ink') }
+  if (c.width !== W * k) { c.width = W * k; c.height = H * k }
+  x.setTransform(k, 0, 0, k, 0, 0); x.clearRect(0, 0, W, H)
+  const n = now.noise.length, base = H * .74, step = W / n
+  for (let i = 0; i < n; i++) {
+    x.globalAlpha = i / n * M.seconds <= w ? 1 : .4
+    x.fillStyle = draw.ink.go; const h = Math.min(1, now.noise[i] / 1.5) * (base - 8); x.fillRect(i * step, base - h, Math.max(1, step - 1), h)
+    x.fillStyle = draw.ink.away; const a = Math.min(1, now.corner[i] / .6) * (H - base - 2); x.fillRect(i * step, base + 1, Math.max(1, step - 1), a)
+  }
+  x.globalAlpha = 1
+  for (const m of M.marks) if (m.goal) { x.fillStyle = m.side === 'home' ? draw.ink.go : draw.ink.away; x.beginPath(); x.arc(m.at / M.seconds * W, 5, 4, 0, 7); x.fill() }
+  x.fillStyle = draw.ink.ink; x.fillRect(w / M.seconds * W - 1, 0, 2, H)
+}
+let shown = ''
+function show(w) {
+  const t = matchTime(w), past = M.marks.filter((m) => m.at <= w), score = past.findLast((m) => m.goal)?.score ?? [0, 0], last = past.at(-1)
+  $('clock').textContent = minute(t); $('score').textContent = score.join(':'); $('now').textContent = last && w - last.at < 6 ? last.text : ''
+  const line = now.lines.findLast((l) => l.at <= w && w < l.until + .6), text = line ? `“${line.text}”` : ''
+  if (text !== shown) $('said').textContent = shown = text
+  $('noise').setAttribute('aria-valuenow', Math.round(w)); $('noise').setAttribute('aria-valuetext', minute(t))
+  draw(w)
+}
+const at = () => (sound.src && sound.readyState ? sound.currentTime : wanted)
+function tick() { show(at()); if (!sound.paused) requestAnimationFrame(tick) }
+function start(w) {
+  const file = `match/${now.name}.mp3`
+  if (!sound.src.endsWith(file)) sound.src = file
+  wanted = w
+  const go = () => { sound.currentTime = w }
+  if (sound.readyState) go(); else sound.addEventListener('loadedmetadata', go, { once: true })
+  sound.play().catch(() => {})
+}
+const jump = (w) => { w = Math.max(0, Math.min(M.seconds - .5, w)); if (sound.paused) { wanted = w; if (sound.readyState) sound.currentTime = w; show(w) } else start(w) }
+sound.onplay = () => { $('play').innerHTML = STOP; $('play').ariaLabel = 'Pause'; tick() }
+sound.onpause = () => { wanted = sound.currentTime || wanted; $('play').innerHTML = PLAY; $('play').ariaLabel = 'Play' }
+sound.onended = () => { wanted = 0 }
+sound.onerror = () => { $('said').textContent = 'The sound did not load.' }
+$('play').onclick = () => (sound.paused ? start(at() >= M.seconds - 1 ? 0 : at()) : sound.pause())
+$('noise').onclick = (e) => jump(e.offsetX / $('noise').clientWidth * M.seconds)
+$('noise').onkeydown = (e) => { const by = { ArrowLeft: -5, ArrowRight: 5 }[e.key]; if (by) { e.preventDefault(); jump(at() + by) } }
+for (const v of M.versions) {
+  const b = Object.assign(document.createElement('button'), { ariaPressed: String(v === now), onclick() {
+    const w = at(), on = !sound.paused
+    now = v; for (const o of $('grounds').children) o.ariaPressed = String(o === b)
+    if (on) start(w); else { sound.pause(); sound.removeAttribute('src'); wanted = w }
+    show(w)
+  } })
+  b.append(v.title, Object.assign(document.createElement('small'), { textContent: v.note })); $('grounds').append(b)
+}
+for (const m of M.marks) {
+  const b = Object.assign(document.createElement('button'), { onclick: () => start(Math.max(0, m.at - 5)) }), li = document.createElement('li')
+  b.append(Object.assign(document.createElement('b'), { textContent: minute(m.t) }), Object.assign(document.createElement('span'), { textContent: m.text, className: m.side }), Object.assign(document.createElement('b'), { textContent: m.goal ? m.score.join(':') : '' }))
+  li.append(b); $('marks').append(li)
+}
+addEventListener('resize', () => show(at()))
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { draw.ink = null; show(at()) })
+show(0)
+</script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three commentators</title>
+<style>
+:root { color-scheme: light dark; --bg: light-dark(#f4f5f1, #10140f); --card: light-dark(#fff, #1a2019); --ink: light-dark(#141a13, #eef2ea); --soft: light-dark(#566052, #a3ae9d); --line: light-dark(#d5dacf, #2f382c); --go: light-dark(#1d6b3a, #6fd08f); --on-go: light-dark(#fff, #08150c) }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.45 system-ui, sans-serif; padding: 24px 16px 48px }
+main { max-width: 680px; margin: 0 auto }
+h1 { font-size: 26px; line-height: 1.2; margin: 0 0 8px }
+h2 { font-size: 19px; margin: 28px 0 10px }
+p { margin: 0 0 8px; color: var(--soft) }
+a { color: inherit }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer }
+button:focus-visible { outline: 3px solid var(--go); outline-offset: -3px }
+ul { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden }
+li { display: flex; align-items: center; gap: 8px; padding: 6px 8px 6px 14px }
+li + li { border-top: 1px solid var(--line) }
+li > span { flex: 1; min-width: 0 }
+li small { display: block; color: var(--soft); font-size: 15px }
+li button { flex: none; min-width: 48px; min-height: 48px; border-radius: 10px; border: 1px solid var(--line); font-weight: 600 }
+.all { padding: 0 14px }
+[data-on] { background: var(--go); color: var(--on-go); border-color: var(--go) }
+</style>
+</head>
+<body>
+<main>
+<h1>Three commentators</h1>
+<p>Computer voices; no real person's voice was copied. None of them is in the game yet. Would you want to hear one for a whole season?</p>
+<h2>Listen to a whole mood</h2>
+<ul id="voices"></ul>
+<div id="lines"></div>
+<p style="margin-top:24px"><a href="match.html">A whole match in two minutes</a> · <a href="../">Back to the game</a></p>
+</main>
+<script src="voice-60/list.js"></script>
+<script>
+const { voices, lines } = window.VOICES, sound = new Audio(), make = (tag, set = {}, ...kids) => { const e = Object.assign(document.createElement(tag), set); e.append(...kids); return e }
+const MOODS = { calm: 'Calm', rise: 'Rising', shout: 'Shouting' }, file = (v, i) => `voice-60/${v.id}/${String(i + 1).padStart(2, '0')}.mp3`
+let queue = [], on = null
+const next = () => { on?.removeAttribute('data-on'); on = null; const q = queue.shift(); if (!q) return; on = q.button; on.dataset.on = ''; sound.src = q.src; sound.play().catch(() => {}) }
+sound.onended = next
+sound.onerror = () => { if (on) next() }
+function play(list, button) {
+  const same = on && on === button
+  sound.pause(); queue = []; on?.removeAttribute('data-on'); on = null
+  if (!same) { queue = list; next() }
+}
+for (const v of voices) {
+  const row = make('li', { style: 'flex-wrap:wrap' }, make('span', { style: 'flex-basis:100%' }, make('strong', { textContent: `${v.letter}. ${v.name}` }), make('small', { textContent: v.note })))
+  for (const [k, word] of Object.entries(MOODS)) {
+    const b = make('button', { textContent: word, className: 'all', ariaLabel: `${v.name}: all ${word.toLowerCase()} lines`, onclick: () => play(lines.flatMap((l, i) => (l.kind === k ? [{ src: file(v, i), button: b }] : [])), b) })
+    row.append(b)
+  }
+  document.querySelector('#voices').append(row)
+}
+for (const [k, word] of Object.entries(MOODS)) {
+  const ul = make('ul')
+  lines.forEach((l, i) => {
+    if (l.kind !== k) return
+    ul.append(make('li', {}, make('span', { textContent: l.text }), ...voices.map((v) => { const b = make('button', { textContent: v.letter, ariaLabel: `${v.name}: ${l.text}`, onclick: () => play([{ src: file(v, i), button: b }], b) }); return b })))
+  })
+  document.querySelector('#lines').append(make('h2', { textContent: word }), ul)
+}
+</script>
+</body>
+</html>

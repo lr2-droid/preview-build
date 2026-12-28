@@ -1,0 +1,1 @@
+import{t}from"./src-BYZi_Q2O.js";import{it as e}from"./first-DGZ-pboM.js";var n=(n,r)=>t(n,{...r,managed:e(r.feed)});export{n as t};

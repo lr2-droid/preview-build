@@ -1,0 +1,1 @@
+export{Mn as clubs,Pn as colours,Nn as default,Fn as format,In as leagues,Ln as world}from"./first-DGZ-pboM.js";
