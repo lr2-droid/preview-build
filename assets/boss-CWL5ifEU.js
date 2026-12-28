@@ -1,0 +1,1 @@
+import{n as e}from"./office-BRytv-gN.js";import{n as t}from"./Club-OIAeWz_d.js";export{t as Honours,e as ManagerPage};
