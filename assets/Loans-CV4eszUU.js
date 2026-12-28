@@ -1,1 +1,0 @@
-export{t as Loan,n as Loans}from"./Loans-CrGoRnPd.js";
