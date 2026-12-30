@@ -1,0 +1,1 @@
+export{Pn as clubs,In as colours,Fn as default,Ln as format,Rn as leagues,zn as world}from"./first-9n-sNbVP.js";

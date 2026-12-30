@@ -1,0 +1,1 @@
+export{t as listen}from"./word-QCpjp0k0.js";
