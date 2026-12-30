@@ -1,0 +1,1 @@
+export{r as headlines}from"./world-BqSW3vp6.js";

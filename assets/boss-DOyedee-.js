@@ -1,0 +1,1 @@
+import{n as e}from"./office-DJGZLTxL.js";import{n as t}from"./Club-BTAbDFdn.js";export{t as Honours,e as ManagerPage};

@@ -1,0 +1,1 @@
+export{t as Loan,n as Loans}from"./Loans-C_NzO0v8.js";
