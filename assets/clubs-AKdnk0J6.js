@@ -1,0 +1,1 @@
+export{Fn as default}from"./first-B5lc9vV1.js";

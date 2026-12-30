@@ -1,0 +1,1 @@
+import{t}from"./src-Cas7Tcrf.js";import{at as e}from"./first-B5lc9vV1.js";var n=(n,r)=>t(n,{...r,managed:e(r.feed)});export{n as t};
