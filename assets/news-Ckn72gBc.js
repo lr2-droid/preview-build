@@ -1,0 +1,1 @@
+export{r as prizeFact,i as prizeName}from"./news-BzXLTFZF.js";

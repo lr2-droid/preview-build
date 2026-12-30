@@ -1,0 +1,1 @@
+export{t as listen}from"./word-DM9ycZ8L.js";
