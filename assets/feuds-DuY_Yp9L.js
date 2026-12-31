@@ -1,0 +1,1 @@
+import{n,t}from"./rivals-BAj5_e6O.js";var e={near:n,invented:t},r=(n,t)=>Object.entries(e[n][t]??{}).filter(([,n])=>n>=60).sort((n,t)=>t[1]-n[1])[0]?.[0];export{r as worstOf};

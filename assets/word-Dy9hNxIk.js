@@ -1,0 +1,1 @@
+export{t as listen}from"./word-Bi6n_6OD.js";

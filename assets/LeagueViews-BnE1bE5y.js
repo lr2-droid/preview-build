@@ -1,0 +1,1 @@
+import{Gr as e,Yr as t,v as n}from"./first-GAqCm-0I.js";var r=t();function i({now:t}){let{t:i}=e();return r.jsx(n,{label:i(`league.sides`),now:t,options:[{to:`league`,label:i(`league.table`)},{to:`league/fixtures`,label:i(`league.fixtures`)},{to:`league/leaders`,label:i(`league.leaders`)},{to:`league/numbers`,label:i(`league.numbers`)}]})}export{i as t};
