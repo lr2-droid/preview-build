@@ -1,0 +1,1 @@
+export{n as startMatch3D}from"./match3d-CyJrX5Ph.js";
