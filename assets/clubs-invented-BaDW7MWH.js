@@ -1,1 +1,0 @@
-export{Bn as clubs,Hn as colours,Vn as default,Un as format,Wn as leagues,Gn as world}from"./first-GAqCm-0I.js";

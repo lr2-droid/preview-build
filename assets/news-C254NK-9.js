@@ -1,1 +1,0 @@
-export{r as prizeFact,i as prizeName}from"./news-5tkLLRSm.js";

@@ -1,1 +1,0 @@
-export{t as Full,n as Offers,r as Search,i as Shortlist,a as TargetTable}from"./Transfers-Bz7dP5P8.js";

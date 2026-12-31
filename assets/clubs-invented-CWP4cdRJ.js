@@ -1,0 +1,1 @@
+export{Bn as clubs,Hn as colours,Vn as default,Un as format,Wn as leagues,Gn as world}from"./first-BvFS8W4E.js";

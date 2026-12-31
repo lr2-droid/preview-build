@@ -1,1 +1,0 @@
-export{r as headlines}from"./world-BNgj1Djt.js";

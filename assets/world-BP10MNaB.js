@@ -1,1 +1,0 @@
-export{r as headlines}from"./world-CA16_n7u.js";
