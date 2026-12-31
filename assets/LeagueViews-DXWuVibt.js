@@ -1,0 +1,1 @@
+import{$r as e,Yr as t,v as n}from"./first-BlEhEuzq.js";var r=e();function i({now:e}){let{t:i}=t();return r.jsx(n,{label:i(`league.sides`),now:e,options:[{to:`league`,label:i(`league.table`)},{to:`league/fixtures`,label:i(`league.fixtures`)},{to:`league/leaders`,label:i(`league.leaders`)},{to:`league/numbers`,label:i(`league.numbers`)}]})}export{i as t};
