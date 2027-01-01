@@ -1,0 +1,1 @@
+import{m as e}from"./crest-ijljJXZx.js";import{n}from"./made-DqSd8fsW.js";import{r}from"./drawings-CwSJ1bbM.js";var t={id:`new`,ground:{}},i=({crest:i,kit:a},o)=>r(`m${o<=44}/${i.shape}/${i.emblem}/${a.main}/${a.second}/${a.pattern}`,()=>e(n({name:``,crest:i,kit:a},t).crest,{name:``,shortName:``,code:``,founded:1900},o<=44?44:128));export{i as madeCrest};

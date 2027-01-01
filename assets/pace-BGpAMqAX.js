@@ -1,0 +1,1 @@
+var e=`app-speed`,t=[1,2,4];function n(){try{let n=Number(localStorage.getItem(e));return t.includes(n)?n:1}catch{return 1}}function r(t){try{localStorage.setItem(e,String(t))}catch{}}export{r as n,n as r,t};

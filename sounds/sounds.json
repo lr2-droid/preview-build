@@ -1,92 +1,64 @@
 {
  "loops": {
-  "bed-calm": {
+  "bed-crowd": {
    "start": 0.15,
-   "length": 16.0,
+   "length": 126.0,
    "group": "crowd",
-   "about": "Hum of a full ground",
+   "about": "Stands of a big ground",
    "bytes": {
-    "webm": 76031,
-    "mp3": 82052
+    "webm": 312145,
+    "mp3": 379388
    },
-   "low": true
-  },
-  "bed-alive": {
-   "start": 0.15,
-   "length": 16.0,
-   "group": "crowd",
-   "about": "Busy crowd, voices and calls",
-   "bytes": {
-    "webm": 76006,
-    "mp3": 82052
-   },
-   "low": true
-  },
-  "bed-roar": {
-   "start": 0.15,
-   "length": 12.5,
-   "group": "crowd",
-   "about": "Sustained roar",
-   "bytes": {
-    "webm": 61563,
-    "mp3": 64532
-   },
-   "low": true
-  },
-  "bed-angry": {
-   "start": 0.15,
-   "length": 11.0,
-   "group": "crowd",
-   "about": "Booing and whistling",
-   "bytes": {
-    "webm": 54948,
-    "mp3": 56972
-   },
-   "low": true
+   "low": true,
+   "rate": 16000
   },
   "bed-few": {
    "start": 0.15,
-   "length": 12.5,
+   "length": 126.0,
    "group": "crowd",
    "about": "A few hundred people at a small ground",
    "bytes": {
-    "webm": 60503,
-    "mp3": 64532
+    "webm": 315193,
+    "mp3": 379388
    },
-   "low": true
+   "low": true,
+   "rate": 16000
+  },
+  "bed-roar": {
+   "start": 0.15,
+   "length": 48.5,
+   "group": "crowd",
+   "about": "Sustained roar",
+   "bytes": {
+    "webm": 125787,
+    "mp3": 146864
+   },
+   "low": true,
+   "rate": 16000
+  },
+  "bed-angry": {
+   "start": 0.15,
+   "length": 14.0,
+   "group": "crowd",
+   "about": "Booing and whistling",
+   "bytes": {
+    "webm": 37805,
+    "mp3": 43400
+   },
+   "low": true,
+   "rate": 16000
   },
   "bed-applause": {
    "start": 0.15,
-   "length": 11.5,
+   "length": 14.0,
    "group": "crowd",
    "about": "Applause",
    "bytes": {
-    "webm": 56192,
-    "mp3": 59492
+    "webm": 36640,
+    "mp3": 43400
    },
-   "low": true
-  },
-  "rain": {
-   "start": 0.15,
-   "length": 9.0,
-   "group": "weather",
-   "about": "Rain",
-   "bytes": {
-    "webm": 45292,
-    "mp3": 56228
-   },
-   "low": false
-  },
-  "wind": {
-   "start": 0.15,
-   "length": 10.5,
-   "group": "weather",
-   "about": "Wind",
-   "bytes": {
-    "webm": 52914,
-    "mp3": 65156
-   },
-   "low": false
+   "low": true,
+   "rate": 16000
   }
  },
  "packs": {
@@ -131,8 +103,8 @@
    },
    "seconds": 49.05,
    "bytes": {
-    "webm": 281750,
-    "mp3": 245732
+    "webm": 234161,
+    "mp3": 196628
    },
    "low": true
   },
@@ -157,8 +129,8 @@
    },
    "seconds": 20.77,
    "bytes": {
-    "webm": 128448,
-    "mp3": 104372
+    "webm": 105727,
+    "mp3": 83540
    },
    "low": true
   },
@@ -199,8 +171,8 @@
    },
    "seconds": 36.81,
    "bytes": {
-    "webm": 210512,
-    "mp3": 184532
+    "webm": 174538,
+    "mp3": 147668
    },
    "low": true
   },
@@ -527,8 +499,8 @@
    },
    "seconds": 17.02,
    "bytes": {
-    "webm": 97918,
-    "mp3": 85652
+    "webm": 80235,
+    "mp3": 68564
    },
    "low": true
   },
@@ -541,8 +513,8 @@
    },
    "seconds": 17.02,
    "bytes": {
-    "webm": 101183,
-    "mp3": 85652
+    "webm": 83184,
+    "mp3": 68564
    },
    "low": true
   },
@@ -555,8 +527,8 @@
    },
    "seconds": 17.22,
    "bytes": {
-    "webm": 98207,
-    "mp3": 86612
+    "webm": 80709,
+    "mp3": 69332
    },
    "low": true
   },
@@ -573,8 +545,8 @@
    },
    "seconds": 6.04,
    "bytes": {
-    "webm": 39328,
-    "mp3": 30692
+    "webm": 31324,
+    "mp3": 24596
    },
    "low": true
   },
@@ -656,7 +628,7 @@
    "seconds": 14.84,
    "bytes": {
     "webm": 61812,
-    "mp3": 74732
+    "mp3": 59828
    },
    "low": true
   },
