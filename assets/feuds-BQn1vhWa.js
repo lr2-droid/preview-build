@@ -1,0 +1,1 @@
+import{c as e}from"./news-aW3YFdMw.js";var t={near:e,invented:e},n=(e,n)=>Object.entries(t[e][n]??{}).filter(([,e])=>e>=60).sort((e,t)=>t[1]-e[1])[0]?.[0];export{n as worstOf};

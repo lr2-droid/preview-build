@@ -1,0 +1,1 @@
+var e=e=>/^(gk_)/.test(e)||/throw_in/.test(e)?`ball`:/fist|pump/.test(e)?`fist`:/point/.test(e)?`point`:/clap|applau/.test(e)?`clap`:/arms_up|hands_up|knee_slide|arms_wide|appeal/.test(e)?`open`:/jog|run|sprint|header|shot|dribble|chase/.test(e)?`run`:`relaxed`;export{e as t};
