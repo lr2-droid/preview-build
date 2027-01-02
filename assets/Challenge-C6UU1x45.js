@@ -1,0 +1,1 @@
+export{n as Challenged}from"./Challenge-2K7zaxyY.js";
