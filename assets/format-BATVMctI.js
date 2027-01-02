@@ -1,0 +1,1 @@
+var e={game:`Unsackable`,gameVersion:`0.1.0`,formatVersion:1,migrations:Array.from({length:0},(e,t)=>({from:t+1,describe:`The world reads its older saves by itself.`,up:e=>e})),validate:e=>typeof e.world==`string`&&e.world.length>1e3?[]:[`the world is missing`]};export{e as careerFormat};

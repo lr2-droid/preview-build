@@ -1,0 +1,1 @@
+var e=[`home`,`match/live`,`match/result`],t=()=>location.hash.replace(/^#\/?/,``),n=t()===`match`;addEventListener(`hashchange`,()=>{t()===`match`?n=!0:e.includes(t())&&(n=!1)});var r=()=>n;export{r as t};
