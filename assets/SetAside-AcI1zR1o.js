@@ -1,0 +1,1 @@
+import{Ci as e,yi as t}from"./index-C5Vu5bFd.js";/* empty css             */var n=e(),r=e=>e.setAside??0;function i({budget:e}){let{money:i}=t(),a=r(e);return a>0?n.jsxs(`p`,{className:`set-aside`,children:[n.jsx(`b`,{children:i(a)}),` is set aside for open talks. It is free again if a deal falls through.`]}):null}export{r as n,i as t};
